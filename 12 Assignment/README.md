@@ -16,7 +16,7 @@ Create a Java Spring Boot application that exposes RESTful endpoints for managin
 
 | Field | Type | Description |
 |--------|------|-------------|
-| id | Long | Primary Key (Auto-generated) |
+| id | Integer | Primary Key (Auto-generated) |
 | title | String | Title of the book |
 | author | String | Author of the book |
 | publication | String | Publication name |
